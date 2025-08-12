@@ -88,7 +88,7 @@ function Home() {
             </div>
         );
     }
-
+ 
     return (
         <div className="bg-yellow-50 min-h-screen p-6">
             <h1 className="text-5xl font-bold my-6 text-center text-gray-800 mt-20">Meals</h1>
